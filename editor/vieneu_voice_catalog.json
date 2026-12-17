@@ -1,0 +1,55 @@
+{
+  "styles": [
+    {
+      "id": "comedy_story",
+      "label": "Anh 3 Tô Cơm · kể chuyện bựa",
+      "base_voice": "Adam bựa",
+      "filters": ["atempo=1.08", "equalizer=f=1800:t=q:w=1:g=2", "acompressor=threshold=-18dB:ratio=2.2:attack=8:release=140"]
+    },
+    {
+      "id": "robot",
+      "label": "Người máy · điện tử, nhịp đều",
+      "base_voice": "Hải Đăng",
+      "filters": ["highpass=f=140", "lowpass=f=4200", "tremolo=f=16:d=0.35", "aecho=0.75:0.72:25|50:0.52|0.28"]
+    },
+    {
+      "id": "film_review",
+      "label": "Review phim · sáng, rõ, sinh động",
+      "base_voice": "Mai Anh",
+      "filters": ["atempo=1.04", "equalizer=f=2800:t=q:w=1:g=2", "acompressor=threshold=-20dB:ratio=2:attack=10:release=180"]
+    },
+    {
+      "id": "horror_story",
+      "label": "Kể chuyện ma · trầm, chậm, vang nhẹ",
+      "base_voice": "Thiền Tâm Đức",
+      "filters": ["atempo=0.84", "equalizer=f=140:t=q:w=1:g=3", "aecho=0.8:0.86:80|130:0.32|0.18"]
+    }
+  ],
+  "presets": [
+    ["Adam bựa", "Nam · Bắc · Phong cách tự nhiên"],
+    ["Trúc Ly", "Nữ · Bắc · Phong cách tự nhiên"],
+    ["Thiện Minh", "Nam · Bắc · Phong cách kể chuyện"],
+    ["Mai Anh", "Nữ · Bắc · Phong cách tin tức"],
+    ["Hải Đăng", "Nam · Bắc · Phong cách tự nhiên"],
+    ["Thùy Dung", "Nữ · Nam · Phong cách tin tức"],
+    ["Thiền Tâm Đức", "Nam · Bắc · Phong cách kể chuyện"],
+    ["Ngọc Huyền", "Nữ · Bắc · Giọng đọc tự nhiên"],
+    ["Quang Sơn", "Nam · Trung · Phong cách tự nhiên"],
+    ["Ngọc Trân", "Nữ · Trung · Phong cách tự nhiên"],
+    ["Minh Đức", "Nam · Bắc · Phong cách tin tức"],
+    ["Phạm Tuyên", "Nam · Bắc · Phong cách tự nhiên"],
+    ["Thái Sơn", "Nam · Nam · Phong cách kể chuyện"],
+    ["Xuân Vĩnh", "Nam · Bắc · Phong cách tự nhiên"],
+    ["Thanh Bình", "Nam · Bắc · Phong cách kể chuyện"],
+    ["Ngọc Linh", "Nữ · Bắc · Phong cách kể chuyện"],
+    ["Đoan Trang", "Nữ · Bắc · Phong cách tự nhiên"],
+    ["Thục Đoan", "Nữ · Nam · Phong cách kể chuyện"],
+    ["Minh Triết", "Nam · Nam · Phong cách tin tức"],
+    ["Mỹ Duyên", "Nữ · Nam · Phong cách đọc truyện"],
+    ["Quỳnh Anh", "Nữ · Bắc · Phong cách đọc truyện"],
+    ["Đức Trí", "Nam · Nam · Phong cách đọc truyện"],
+    ["Kim Thanh", "Nữ · Nam · Phong cách đọc truyện"],
+    ["Adam", "Nam · Nam · Giọng đọc tự nhiên"],
+    ["Quốc Tuấn", "Nam · Bắc · Phong cách tự nhiên"]
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "BV525_streaming",
+    "type": 0
+  },
+  {
+    "id": "BV528_streaming",
+    "type": 1
+  },
+  {
+    "id": "BV017_streaming",
+    "type": 2
+  },
+  {
+    "id": "BV016_streaming",
+    "type": 3
+  },
+  {
+    "id": "BV023_streaming",
+    "type": 4
+  },
+  {
+    "id": "BV024_streaming",
+    "type": 5
+  },
+  {
+    "id": "BV018_streaming",
+    "type": 6
+  },
+  {
+    "id": "BV523_streaming",
+    "type": 7
+  },
+  {
+    "id": "BV521_streaming",
+    "type": 8
+  },
+  {
+    "id": "BV522_streaming",
+    "type": 9
+  },
+  {
+    "id": "BV524_streaming",
+    "type": 10
+  },
+  {
+    "id": "BV520_streaming",
+    "type": 11
+  },
+  {
+    "id": "VOV401_bytesing3_kangkangwuqu",
+    "type": 12
+  },
+  {
+    "id": "VOV402_bytesing3_oh",
+    "type": 13
+  },
+  {
+    "id": "VOV402_bytesing3_aidelizan",
+    "type": 14
+  },
+  {
+    "id": "jp_005",
+    "type": 15
+  }
+]

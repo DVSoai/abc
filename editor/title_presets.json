@@ -1,0 +1,286 @@
+{
+  "text_styles": [
+    {
+      "id": "plain",
+      "name": "Trắng viền đen",
+      "color": "#FFFFFF",
+      "outline": "#090A0E",
+      "outline_width": 1.6,
+      "shadow": "#000000",
+      "shadow_blur": 3,
+      "shadow_dx": 0,
+      "shadow_dy": 2
+    },
+    {
+      "id": "sunny",
+      "name": "Vàng nổi bật",
+      "color": "#FFE65B",
+      "outline": "#281B08",
+      "outline_width": 1.8,
+      "shadow": "#000000",
+      "shadow_blur": 4,
+      "shadow_dx": 1,
+      "shadow_dy": 2
+    },
+    {
+      "id": "gold",
+      "name": "Vàng ánh kim",
+      "color": "#FFC857",
+      "outline": "#62370B",
+      "outline_width": 2.3,
+      "shadow": "#1C1005",
+      "shadow_blur": 5,
+      "shadow_dx": 1,
+      "shadow_dy": 3
+    },
+    {
+      "id": "cyan_glow",
+      "name": "Neon xanh ngọc",
+      "color": "#7BFFF0",
+      "outline": "#075B61",
+      "outline_width": 1.6,
+      "shadow": "#21EBDD",
+      "shadow_blur": 10,
+      "shadow_dx": 0,
+      "shadow_dy": 0
+    },
+    {
+      "id": "pink_glow",
+      "name": "Neon hồng",
+      "color": "#FF9DCB",
+      "outline": "#681E52",
+      "outline_width": 1.7,
+      "shadow": "#FF39B8",
+      "shadow_blur": 9,
+      "shadow_dx": 0,
+      "shadow_dy": 0
+    },
+    {
+      "id": "red",
+      "name": "Đỏ điện ảnh",
+      "color": "#FF6B73",
+      "outline": "#4B1118",
+      "outline_width": 2.0,
+      "shadow": "#12090B",
+      "shadow_blur": 4,
+      "shadow_dx": 1,
+      "shadow_dy": 2
+    },
+    {
+      "id": "blue",
+      "name": "Xanh băng",
+      "color": "#8CCBFF",
+      "outline": "#182B69",
+      "outline_width": 2.0,
+      "shadow": "#102044",
+      "shadow_blur": 5,
+      "shadow_dx": 0,
+      "shadow_dy": 2
+    },
+    {
+      "id": "violet",
+      "name": "Tím mộng mơ",
+      "color": "#E3B8FF",
+      "outline": "#452060",
+      "outline_width": 1.9,
+      "shadow": "#A34EFF",
+      "shadow_blur": 7,
+      "shadow_dx": 0,
+      "shadow_dy": 1
+    },
+    {
+      "id": "green",
+      "name": "Xanh lá",
+      "color": "#B6FF8C",
+      "outline": "#244C22",
+      "outline_width": 1.8,
+      "shadow": "#163219",
+      "shadow_blur": 4,
+      "shadow_dx": 0,
+      "shadow_dy": 2
+    },
+    {
+      "id": "orange",
+      "name": "Cam năng lượng",
+      "color": "#FFB76C",
+      "outline": "#55210F",
+      "outline_width": 2.0,
+      "shadow": "#1D110A",
+      "shadow_blur": 5,
+      "shadow_dx": 1,
+      "shadow_dy": 2
+    },
+    {
+      "id": "rose",
+      "name": "Hồng phấn",
+      "color": "#FFB8CF",
+      "outline": "#5F2339",
+      "outline_width": 1.8,
+      "shadow": "#351623",
+      "shadow_blur": 5,
+      "shadow_dx": 0,
+      "shadow_dy": 2
+    },
+    {
+      "id": "mono",
+      "name": "Trắng tối giản",
+      "color": "#F8FAFF",
+      "outline": "#202632",
+      "outline_width": 0.8,
+      "shadow": "#000000",
+      "shadow_blur": 2,
+      "shadow_dx": 0,
+      "shadow_dy": 1
+    }
+  ],
+  "title_templates": [
+    {
+      "id": "title",
+      "name": "TIÊU ĐỀ CHÍNH",
+      "text": "Tiêu đề của bạn",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#FFFFFF",
+      "text_style": "plain",
+      "font_family": "Segoe UI",
+      "font_weight": 700
+    },
+    {
+      "id": "art_gold",
+      "name": "ÁNH KIM",
+      "text": "Khoảnh khắc vàng",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#FFC857",
+      "text_style": "gold",
+      "font_family": "Georgia",
+      "font_weight": 700,
+      "text_effects": {
+        "outline_width": 1,
+        "glow_color": "#E0A344",
+        "glow_intensity": 20,
+        "glow_blur": 5
+      }
+    },
+    {
+      "id": "art_neon",
+      "name": "NEON ĐÊM",
+      "text": "Đêm rực rỡ",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#7BFFF0",
+      "text_style": "cyan_glow",
+      "font_family": "Bahnschrift",
+      "font_weight": 600,
+      "text_effects": {
+        "outline_width": 0.7,
+        "glow_color": "#21EBDD",
+        "glow_intensity": 55,
+        "glow_blur": 8
+      }
+    },
+    {
+      "id": "art_cinema",
+      "name": "ĐIỆN ẢNH",
+      "text": "CÂU CHUYỆN BẮT ĐẦU",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#FF7A80",
+      "text_style": "red",
+      "font_family": "Impact",
+      "font_weight": 400,
+      "text_effects": {
+        "outline_width": 0.7,
+        "shadow_blur": 2
+      }
+    },
+    {
+      "id": "art_editorial",
+      "name": "THANH LỊCH",
+      "text": "Những ngày bình yên",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#F8FAFF",
+      "text_style": "mono",
+      "font_family": "Cambria",
+      "font_weight": 400,
+      "text_effects": {
+        "outline_width": 0.3,
+        "shadow_blur": 2
+      }
+    },
+    {
+      "id": "art_rose",
+      "name": "SẮC HỒNG",
+      "text": "Điều tuyệt vời nhất",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#FFB8CF",
+      "text_style": "pink_glow",
+      "font_family": "Segoe Print",
+      "font_weight": 400,
+      "text_effects": {
+        "outline_width": 0.5,
+        "glow_color": "#FF39B8",
+        "glow_intensity": 30,
+        "glow_blur": 6
+      }
+    },
+    {
+      "id": "art_handwritten",
+      "name": "NÉT VIẾT TAY",
+      "text": "Gửi một lời thương",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#FFE0B9",
+      "text_style": "mono",
+      "font_family": "Segoe Script",
+      "font_weight": 400,
+      "text_effects": {
+        "outline_width": 0.3
+      }
+    },
+    {
+      "id": "art_minimal",
+      "name": "TỐI GIẢN",
+      "text": "Một ngày thật nhẹ",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#D6E5FA",
+      "text_style": "mono",
+      "font_family": "Calibri",
+      "font_weight": 300,
+      "text_effects": {
+        "outline_width": 0.2
+      }
+    },
+    {
+      "id": "art_mono",
+      "name": "MONOSPACE",
+      "text": "Một khoảnh khắc",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#A7E8CA",
+      "text_style": "mono",
+      "font_family": "Consolas",
+      "font_weight": 400,
+      "text_effects": {
+        "outline_width": 0.3
+      }
+    },
+    {
+      "id": "art_classic",
+      "name": "CỔ ĐIỂN",
+      "text": "Ngày ấy, chúng ta",
+      "font_size": 33,
+      "y": 0.5,
+      "color": "#EAD2B1",
+      "text_style": "mono",
+      "font_family": "Times New Roman",
+      "font_weight": 400,
+      "text_effects": {
+        "outline_width": 0.3
+      }
+    }
+  ]
+}

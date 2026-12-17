@@ -1,0 +1,42 @@
+features.automation.v2.validation preflight.<locals>.<genexpr> 165 
+features.collections.library is_merged_video 25 
+features.collections.library _library_video_stat 124 load_virtual_video
+features.collections.media_artwork MediaArtwork._start_frame 140 
+features.collections.media_catalog catalog_records 8 load_virtual_video
+features.collections.media_picker_video PickerRows.paint 65 
+features.collections.media_picker_video VideoPicker.update_preview 398 
+features.collections.video_library MergeDialog.__init__ 141 
+features.collections.video_library MergeDialog.update_merge_method 211 
+features.collections.video_library MergeDialog.confirm 235 
+features.collections.video_library MergeDialog.confirm.<locals>.<genexpr> 242 
+features.collections.video_library VideoLibraryPage.configure_merge 1021 create_virtual_video
+features.collections.video_library VideoLibraryPage.virtual_merge_completed 1051 load_virtual_video
+features.collections.virtual_player <module> 1 source_at,load_virtual_video
+features.collections.virtual_player VirtualVideoPlayer.__init__ 34 load_virtual_video
+features.collections.virtual_player VirtualVideoPlayer.seek 207 source_at
+features.collections.virtual_player VirtualVideoPlayer.toggle_play 237 source_at
+features.download.virtual_input <module> 1 source_at,load_virtual_video
+features.download.virtual_input is_virtual 11 
+features.download.virtual_input info 13 load_virtual_video
+features.download.virtual_input source_at_time 31 source_at
+features.download.virtual_video <module> 1 create_virtual_video,source_at,load_virtual_video
+features.fast_edit.page FastEditPage.refresh_summaries 157 
+features.fast_edit.page FastEditPage.refresh_queue 430 
+features.fast_edit.page FastEditPage.render_preview 466 
+features.fast_edit.pipeline describe 13 load_virtual_video
+features.video_editor.auto_subtitles.pipeline create_subtitles 11 
+features.video_editor.editor_v2 _ThumbnailJob.run 113 
+features.video_editor.editor_v2 LayerPreview._media_path_error 1584 
+features.video_editor.editor_v2 LayerPreview._video_player_error 1683 
+features.video_editor.editor_v2 LayerPreview._audio_effect_signature 2075 
+features.video_editor.editor_v2 LayerPreview._render_keyed_video 2623 
+features.video_editor.editor_v2 LayerEditorWindow._import_paths 3844 
+features.video_editor.film_review.visual_scenes _source 77 source_at,load_virtual_video
+features.video_editor.layer_exporter LayerExportWorker.run 589 
+features.video_editor.media_cache project_sources 7 
+features.video_editor.overlay_frames FrameReader.deliver 71 
+features.video_editor.overlay_tools SubtitleCoverDialog.__init__ 418 
+features.video_editor.preview_proxy proxy_signature 28 
+features.video_editor.preview_proxy VideoProxyWorker.run 133 
+features.video_editor.project_workspace ProjectLoadWorker.run 105 
+features.video_editor.project_workspace ProjectThumbnailWorker.run 138 

@@ -1,0 +1,14 @@
+# Thiết lập chung → Tải xuống
+
+Đối chiếu với bytecode của `r.exe` v1.0.0.190, SHA-256 `E91E76D664302BF7AA2E472B4714FC145A74F1D9F7847BB509DC352D8822D957`. Cửa sổ bản gốc đang yêu cầu bộ cài mới. Vị trí các nhóm, thứ tự điều khiển, nhãn, mô tả và mặc định được xác định từ bytecode. Kiểu ô bo góc, icon và kích thước thực tế được xem trên clone. Chưa đối chiếu trực tiếp khoảng cách và icon với màn hình của bản gốc.
+
+| Mục | Bằng chứng trong `r.exe` | Hành vi trong clone và kết quả |
+|---|---|---|
+| Chất lượng video | `PreferencesDialog._add_storage`, `features.download.quality.QUALITIES`, `normalize_quality`, `resolution_warning` và `queue_engine`. Khóa `download/quality`, mặc định `best`. | Đủ tám mức theo thứ tự từ Cao nhất đến 360p. Lượt tải mới ghi nhận mức chất lượng khi vào hàng đợi. Bộ tải nền tảng nhận thứ tự `res` hoặc `res:<mức>` cùng ưu tiên H.264/AAC. Liên kết tệp trực tiếp giữ nguyên dữ liệu. Thử với mức 720p và tệp 640×360, ứng dụng cảnh báo 360p và tệp giữ nguyên từng byte. Chưa xác minh chọn luồng trên nền tảng thật vì máy thiếu `tools/yt-dlp.exe`. |
+| Bộ nhớ đệm danh mục | `PreferencesDialog._add_storage`, `accept` và `features.download.catalog_cache.CatalogDiskCache`. Phạm vi 1–4096 MB, bước 50 MB, mặc định 200 MB. | Đệm ảnh bìa và trang đầu mỗi danh mục trong thư mục riêng của clone. Trang đầu có hạn 30 phút và mỗi mục có giới hạn 512 KiB. Khi hạ giới hạn, mục ít dùng gần đây bị xóa trước. Thử lưu 1 MB từ giao diện và xác nhận ảnh cũ bị loại, mục mới và tệp ngoài cache được giữ. |
+| Video tải xuống | `PreferencesDialog._add_storage`, `_choose_folder` và `app_paths.output_path`. Dùng `download/folder`, mặc định `Output` trong dữ liệu ứng dụng. | Dùng thư mục đã lưu làm vị trí ban đầu của hộp thoại lưu và tạo thư mục mặc định khi cần. Thử tải MP4 qua HTTP cục bộ vào đường dẫn đã lưu. |
+| Manga tải xuống | `manga_download_folder` và `features.manga_download.storage.set_output_folder`. Mặc định `MangaLibrary` trong dữ liệu ứng dụng. | Màn tải bằng liên kết và màn danh mục đều đọc lựa chọn này. Clone dùng thư mục kho trước đó khi nâng cấp nếu chưa có lựa chọn riêng. Thử tải chương một trang và xác nhận `001.png` nằm trong thư mục đã lưu. Clone đưa thư mục đó vào kho khi lượt tải hoàn tất. |
+| Video đã xuất | `PreferencesDialog._add_storage` và `accept` dùng `editor/video_export_folder`. Để trống thì dùng thư mục dự án. | Qt gợi ý thư mục đã lưu. Nếu để trống hoặc thư mục đã bị dời, đường dẫn trở về thư mục dự án. Thử xuất MP4 1 giây, FFprobe xác nhận có cả rãnh hình và tiếng. |
+| Về mặc định | `PreferencesDialog._reset_download_defaults`. | Trả về Cao nhất, 200 MB, hai thư mục mặc định và bỏ thư mục xuất tùy chọn. Thử lưu, đóng, tạo lại cửa sổ ứng dụng và đọc lại từ dữ liệu trên đĩa. |
+
+Kiểm thử trên Windows với hồ sơ tạm, máy chủ HTTP cục bộ và clip tổng hợp. Không tải model. Dữ liệu cấu hình và cache của bản gốc chỉ được tham chiếu qua logic bytecode. Clone dùng dữ liệu ứng dụng riêng.

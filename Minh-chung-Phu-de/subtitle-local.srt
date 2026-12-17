@@ -1,0 +1,18 @@
+1
+00:00:01,400 --> 00:00:02,309
+Hana walks into the
+room
+
+2
+00:00:02,309 --> 00:00:03,218
+and finds a new
+letter on
+
+3
+00:00:03,218 --> 00:00:04,082
+the wooden table by
+the
+
+4
+00:00:04,082 --> 00:00:04,400
+window.
